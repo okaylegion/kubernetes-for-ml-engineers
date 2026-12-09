@@ -1,0 +1,1 @@
+Telco pilot to write a shell file
